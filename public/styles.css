@@ -1,0 +1,28 @@
+*{box-sizing:border-box} :root{--bg:#0f141b;--card:#171c24;--muted:#90a3b3;--text:#e8f1fb;--pri:#4ea8ff;--pri2:#7ad2ff;--ok:#38d39f;--warn:#ffb020}
+html,body{height:100%} body{margin:0;background:linear-gradient(120deg,#0b1016,#101722 35%,#0f141b);color:var(--text);font:16px/1.5 system-ui,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;background:#0e131a;position:sticky;top:0;border-bottom:1px solid #1f2a36}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .logo{width:36px;height:36px;filter:drop-shadow(0 0 8px rgba(78,168,255,.35))}
+.brand h1{margin:0;font-size:28px;letter-spacing:.3px}
+.brand.mini h1{font-size:22px}
+.top-actions{display:flex;gap:10px}
+.container{max-width:1200px;margin:28px auto;padding:0 18px}
+.hero{background:linear-gradient(135deg,#172131,#111824);padding:18px 20px;border:1px solid #273446;border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+.controls{display:flex;gap:12px;margin:16px 0}
+.controls input,.controls select,.auth input{background:#121823;border:1px solid #273446;color:var(--text);padding:12px 14px;border-radius:12px;outline:none;width:100%}
+.controls input:focus,.controls select:focus,.auth input:focus{border-color:#3a86ff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid #273446;border-radius:18px;padding:14px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.product img{width:100%;height:140px;object-fit:cover;border-radius:12px}
+.product h3{margin:10px 0 6px 0}
+.badges{display:flex;gap:8px;flex-wrap:wrap}
+.badge{font-size:12px;background:#1a2433;border:1px solid #2a3a4f;padding:4px 8px;border-radius:999px}
+.price{font-size:18px;font-weight:700;margin:8px 0}
+.actions{display:flex;gap:8px}
+button,.primary,.ghost{background:#182231;border:1px solid #2b3a51;color:var(--text);padding:10px 14px;border-radius:12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+button.primary,.primary{background:linear-gradient(135deg,var(--pri),var(--pri2));border:none;color:#001224;font-weight:700}
+button.ghost,.ghost{background:#131b27;border:1px solid #243247;color:#a9bed2}
+.center{display:grid;place-items:center;min-height:100%}
+.auth{width:100%;max-width:420px;padding:22px}
+.muted{color:var(--muted)}
+.footer{padding:30px 18px;text-align:center;color:#9fb4c6;opacity:.9}

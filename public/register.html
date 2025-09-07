@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>LaviNova – Registrieren</title>
+  <link rel="stylesheet" href="/styles.css"/>
+</head>
+<body class="center">
+  <div class="card auth">
+    <div class="brand mini">
+      <img src="/logo.png" class="logo"/>
+      <h1>LaviNova</h1>
+    </div>
+    <h2>Registrieren</h2>
+    <form id="regForm">
+      <input name="email" type="email" placeholder="E‑Mail" required/>
+      <input name="password" type="password" minlength="6" placeholder="Passwort (mind. 6 Zeichen)" required/>
+      <button class="primary" type="submit">Konto erstellen</button>
+    </form>
+    <p class="muted">Schon ein Konto? <a href="/login.html">Zum Login</a></p>
+  </div>
+  <script src="/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>LaviNova – Legit Key Shop</title>
+  <link rel="stylesheet" href="/styles.css"/>
+  <script>if(!localStorage.getItem('auth')) location.href='/login.html'</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="/logo.png" alt="LaviNova" class="logo"/>
+      <h1>LaviNova</h1>
+    </div>
+    <div class="top-actions">
+      <button id="logoutBtn" class="ghost">Abmelden</button>
+      <a class="primary" href="https://www.instagram.com/lavicheats/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Experience Gaming – Legit Keys, fair & schnell.</h2>
+      <p>Registrierte Nutzer können hier sicher bestellen. Nach Zahlung wird ein Platzhalter‑Key erzeugt.
+         Den <b>echten Key</b> erhaltet ihr dann manuell via Instagram vom Team.</p>
+    </section>
+
+    <section class="controls">
+      <input id="search" placeholder="Spiel suchen…" />
+      <select id="sort">
+        <option value="popular">Sortieren: Beliebt</option>
+        <option value="price-asc">Preis: aufsteigend</option>
+        <option value="price-desc">Preis: absteigend</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </section>
+
+    <section id="grid" class="grid"></section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2025 LaviNova • Legal & legit • Kein Hack-Verkauf</span>
+  </footer>
+
+  <script src="/products.js"></script>
+  <script src="/shop.js"></script>
+</body>
+</html>
